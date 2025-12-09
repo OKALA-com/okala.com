@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>گردونه شانس ٱوکالا با طعم ۲۰۷</title>
+    <style>
+        /* Farsi Font Import */
+        @font-face {
+            font-family: 'Vazirmatn';
+            src: url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-Medium.woff2') format('woff2');
+            font-weight: 500;
+            font-style: normal;
+        }
+
+        body {
+            font-family: 'Vazirmatn', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #f0f0f5 0%, #e0e0e9 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            width: 100%;
+            max-width: 480px;
+            text-align: center;
+            border-top: 5px solid #ff5722; /* Okala-like accent color */
+        }
+
+        .logo {
+            font-size: 36px;
+            font-weight: bold;
+            color: #ff5722;
+            margin-bottom: 5px;
+        }
+        
+        h1 {
+            color: #000;
+            font-size: 28px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .spinner {
+            border: 6px solid #f3f3f3;
+            border-top: 6px solid #ff9800; /* Spinner color for luck/chance */
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 25px auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .alert-box {
+            background-color: #ffebee; /* Light red/warning background */
+            border: 1px solid #ffcdd2;
+            color: #d32f2f; /* Dark red text */
+            padding: 18px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            font-size: 14px;
+            line-height: 1.7;
+            text-align: justify;
+        }
+        
+        .alert-box strong {
+            color: #c62828;
+            display: block;
+            margin-bottom: 5px;
+            font-size: 15px;
+        }
+
+        .timer-display {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        #timer {
+            font-weight: 700;
+            color: #ff5722;
+            font-size: 32px;
+            display: block;
+        }
+
+        .btn-manual {
+            background-color: #4CAF50; /* Green button for Go */
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 17px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s, transform 0.2s;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-manual:hover {
+            background-color: #43a047;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">ٱوکالا</div>
+        <h1>🎉 گردونه شانس با طعم ۲۰۷ 🎉</h1>
+        
+        <div class="spinner"></div>
+
+        <div class="alert-box">
+            <strong>⚠️ هشدار مهم برای شرکت در قرعه‌کشی!</strong>
+            لطفاً قبل از انتقال به صفحه اصلی، برای اطمینان از ثبت صحیح شانس شما و جلوگیری از خطای سیستم، **فیلترشکن (VPN) یا هر برنامه تغییردهنده IP** را کاملاً خاموش کنید. اتصال شما باید کاملاً بومی و امن باشد.
+        </div>
+
+        <div class="timer-display">
+            درحال آماده‌سازی صفحه جوایز... <br>
+            انتقال خودکار به صفحه اصلی ٱوکالا پس از <span id="timer">5</span> ثانیه
+        </div>
+
+        <button onclick="redirectNow()" class="btn-manual">
+            ورود سریع به گردونه شانس
+        </button>
+    </div>
+
+    <div class="footer">
+        این صفحه توسط تیم پشتیبانی ٱوکالا برای اطمینان از انتقال امن و صحیح شما ایجاد شده است.
+    </div>
+
+    <script>
+        // ********************************
+        // لینک مقصد جدید (تغییر داده شده):
+        // ********************************
+        const destinationURL = "Https://okala.help/207"; 
+
+        let timeLeft = 5;
+        const timerElement = document.getElementById('timer');
+        
+        // Start the countdown
+        const countdown = setInterval(() => {
+            timeLeft--;
+            timerElement.innerText = timeLeft;
+
+            if (timeLeft <= 0) {
+                clearInterval(countdown);
+                redirectNow();
+            }
+        }, 1000);
+
+        function redirectNow() {
+            window.location.href = destinationURL;
+        }
+    </script>
+
+</body>
+</html>
